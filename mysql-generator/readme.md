@@ -1,18 +1,19 @@
-# Gerador de banco MySql via docker!
+# Gerador de banco MySql via docker!  
+![apresentação](images/apresentacao.PNG) 
 
-## Comandos básicos sobre o serviço.
+## Comandos básicos de gerenciamento pelo docker
 
-### ativar serviço do banco:
+### Ativar serviço do banco:
 ``` bash
 docker compose up -d
 ```
 
-### desativar serviço:
+### Desativar serviço:
 ``` bash
 docker compose down
 ```
 
-### desativar serviço e remover containers e volumes (banco e dados do Keycloak) caso precise:
+### Desativar serviço e remover containers e volumes (banco e dados do Keycloak) caso precise:
 ```bash
 docker compose down -v
 ```
@@ -22,7 +23,7 @@ docker compose down -v
 docker image prune -a
 ```
 
-## Habilitar conexão ao banco além do container.
+## Habilitar conexão ao banco além do container
 
 ### Passo 1: Conectando-se ao servidor MySQL de dentro do container.
 ```bash
@@ -72,7 +73,10 @@ conexão e clique em __Concluir__.
 
 ![Passo 3](images/conexao_dbeaver_03.PNG "passo 3")
 
-Conectando-se corretamente, você conseguirá visualizar e acessar o banco de dados aqui:
+### Conclusão:  
+
+Conectando-se corretamente, você conseguirá visualizar e acessar o banco de dados aqui:  
+
 ![Conclusão](images/conexao_dbeaver_04.PNG "conclusão")
 
 ## Explore o MySql!
@@ -85,10 +89,9 @@ CREATE DATABASE `testes`;
 ```
 
 
-
 ## Referências
 
-### Endereço do tutorial que auxiliou no desenvolvimento do projeto.
+### Link do tutorial que auxiliou no desenvolvimento do projeto.
 
-[Tutorial no Medium][https://medium.com/@alan-vieira/rodando-mysql-no-docker-e6e05b727196]  
-Autor do tutorial: [Alan Vieira][https://medium.com/@alan-vieira]
+[Tutorial no Medium](https://medium.com/@alan-vieira/rodando-mysql-no-docker-e6e05b727196)
+Autor do tutorial: [Alan Vieira](https://medium.com/@alan-vieira)
