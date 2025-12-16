@@ -67,9 +67,9 @@ com o arquivo **docker-compose**:
 ![Passo 2](images/conexao_dbeaver_02.PNG "passo 2")
 
 ### Passo 3:
-Ainda no menu de conexão, vá na aba __Propiedades do driver__ e coloque como **true**  
-o valor da propriedade **alowPublicKeyRetrival**. Certificando isso, teste a  
-conexão e clique em __Concluir__.
+Ainda no menu de conexão, vá na aba __Propiedades do driver__ e coloque como **true** o valor  
+da propriedade **alowPublicKeyRetrival**. Certificando isso, teste a  conexão e clique em  
+ __Concluir__.
 
 ![Passo 3](images/conexao_dbeaver_03.PNG "passo 3")
 
@@ -93,5 +93,5 @@ CREATE DATABASE `testes`;
 
 ### Link do tutorial que auxiliou no desenvolvimento do projeto.
 
-[Tutorial no Medium](https://medium.com/@alan-vieira/rodando-mysql-no-docker-e6e05b727196)
+Link: [Tutorial no Medium](https://medium.com/@alan-vieira/rodando-mysql-no-docker-e6e05b727196)    
 Autor do tutorial: [Alan Vieira](https://medium.com/@alan-vieira)
