@@ -13,7 +13,7 @@ docker compose up -d
 docker compose down
 ```
 
-### Desativar serviço e remover containers e volumes (banco e dados do Keycloak) caso precise:
+### Desativar serviço e remover containers e volumes caso precise:
 ```bash
 docker compose down -v
 ```
