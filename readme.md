@@ -44,6 +44,10 @@ Com o DBeaver e o Docker em nossa máquina, podemos explorar diversos SGBDs, bas
 
 ![dbeaver_selector](images/dbeaver_selector.PNG) 
 
+## Instruções para usar os SGBDs  
+
++ [MySQL](mysql-generator/readme.md)
++ [PostgreSQL](postgresql-generator/readme.md)  
 
 ## Referências
 
