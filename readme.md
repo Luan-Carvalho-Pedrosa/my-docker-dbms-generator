@@ -1,0 +1,54 @@
+# Bancos de Dados Relacionais no Docker com DBeaver  
+![apresentação](images/apresentacao.PNG) 
+
+## Desafios diarios e justificativa  
+
+### _"Funciona na minha maquina?"_  
+No contexto do desenvolvimento de softwares, seja em ambientes corporativos, académicos ou até mesmo para projetos pessoais, varias vezes temos o gargalo
+produtivo de tentar instalar e rodar ferramentas que não estavam previamente no nosso ambiente de maquina. Algumas dessas ferramentas são classificadas
+como **Sistemas Gerenciadores de Banco de Dados** (SGBDs), uteis para o armazenamento e manipulação dos dados a serem usados nas aplicações em desenvolvimento
+ou em produção.
+Visando conter tal problemática, tem-se a **conteinerização**, proceso que encapsula e isola aplicações
+e suas dependências para o funcionamento das mesmas. Em resumo, a ferrameta seria executada em um ambiene
+controlado, autonomo e portátil, chamado de *contêiner*, separado do sistema operacional hospedeiro e 
+possível de ser usado em qualquer outro.
+
+#### Docker  
+![docker_logo](images/docker_Logo.PNG) 
+
+Atualmente, o Docker é a plataforma de conteirnerização mais destacavel.
+
+##### Conceitos básicos
+
++ **Imagem Docker:**  Pacote que contem as dependências necessárias para executar determinada aplicação.
++ **Container Docker:** É a instância executável da imagem.
++ **Volumes Docker:** Unidades de armazenamento dos containers para persistência  e compartilhamento.
++ **Arquivos Docker:** 
+    + **dockerfile:** Possui instruções para geração de uma imagem Docker.
+    + **docker-compose:** Arquivo no formato *.yml* que define e executa de 1 a vários containers. 
+
+### _"Como posso ver esse Banco?"_  
+O mundo do TI nos apresenta variados SGBDs com diferentes características e obetivos específicos. É possível destacar o
+PostgreSQL e o MySQL que compartilham as semelhanças de serem relacionais (organizado em tabelas) e de código aberto 
+sendo acessíveis e flexiveis.  
+![sgbds_logo](images/sgbd_logos.PNG) 
+
+Porém, os dois sistemas mencionados possuem  [destacáveis diferenças](https://aws.amazon.com/pt/compare/the-difference-between-mysql-vs-postgresql/) entre si (assim comos os demais   SGBDs), o que interfere na forma de visualizarmos para realização de atividades.
+Diante disso, podemos usar o **DBeaver**, ferramenta que promove uma interface flexível para interação com os diversos SGBDs existentes.
+![dbeaver_logo](images/dbeaver_logo.PNG) 
+
+Com o DBever e o Docker em nossa máquina, podemos explorar diversos SGBDs, bastando apenas instalar e usar corretamente tais ferramentas.  
+![dbeaver_selector](images/dbeaver_selector.PNG) 
+
+
+## Referências
+
++  [Introdução ao Docker (Substack)](https://ramazan001.substack.com/p/introduction-to-docker-a-comprehensive?utm_campaign=post&utm_medium=web)
++  [Containerização (IBM)](https://www.ibm.com/br-pt/think/topics/containerization)
++  [Imagens x Containers (AWS)](https://aws.amazon.com/pt/compare/the-difference-between-docker-images-and-containers/)
++  [Bancos Open Source (4Linux)](https://4linux.com.br/principais-banco-dados-open-source/)
++  [PostgreSQL x MySQL (AWS)](https://aws.amazon.com/pt/compare/the-difference-between-mysql-vs-postgresql/)
++  [Apresentação do DBeaver (Medium)](https://medium.com/@edilsonathaydejunior/dbeaver-explorando-o-universo-dos-bancos-de-dados-5e55048eaf08)
+
+
+
