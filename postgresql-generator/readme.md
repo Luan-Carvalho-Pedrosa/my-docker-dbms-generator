@@ -24,7 +24,7 @@ docker image prune -a
 ```
 
 
-## Conetando-se ao banco pelo DBeaver
+## Conectando-se ao banco pelo DBeaver
 
 ### Passo 1:
 Clique nos botões seguindo a ordem indicada na imagem.
@@ -32,12 +32,12 @@ Clique nos botões seguindo a ordem indicada na imagem.
 ![Passo 1](images/conexao_dbeaver_01.PNG "passo 1")
 
 ### Passo 2:
-Insira as informaçoes do banco. Algumas já aparecerão como preenchidos, mas alguns devem ser inseridos de acordo   
+Insira as informaçoes do banco. Algumas já aparecerão como preenchidos, mas outras devem ser inseridass de acordo   
 com o arquivo **docker-compose**:  
 * __Banco de Dados__: *POSTGRES_DB* no campo _environment_.  
 * __Nome de usuário__: *POSTGRES_USER* no campo _environment_.
-* __Senha__: *POSTGRES_PASSWORD* , também no campo _environment_.
-* __Porta__: Primeiro valor decladrado no campo _ports_
+* __Senha__: *POSTGRES_PASSWORD* , no campo _environment_.
+* __Porta__: Primeiro valor declarado no campo _ports_.
 
 ![Passo 2](images/conexao_dbeaver_02.PNG "passo 2")
 
@@ -63,4 +63,4 @@ CREATE SCHEMA empresa AUTHORIZATION postgres;;
 ### Link do tutorial que auxiliou no desenvolvimento do projeto.
 
 Link: [Tutorial no Medium](https://amanda-pach.medium.com/postgres-com-docker-d1fc0470ced4)    
-Autor do tutorial: [Amanda Alves](https://amanda-pach.medium.com/)
+Autora : [Amanda Alves](https://amanda-pach.medium.com/)

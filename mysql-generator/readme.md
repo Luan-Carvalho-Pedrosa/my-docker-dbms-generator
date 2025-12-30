@@ -50,7 +50,7 @@ update mysql.user set host='%' where user='root';
 ```sql
 FLUSH PRIVILEGES;
 ```
-## Conetando-se ao banco pelo DBeaver
+## Conectando-se ao banco pelo DBeaver
 
 ### Passo 1:
 Clique nos botões seguindo a ordem indicada na imagem.
@@ -58,17 +58,17 @@ Clique nos botões seguindo a ordem indicada na imagem.
 ![Passo 1](images/conexao_dbeaver_01.PNG "passo 1")
 
 ### Passo 2:
-Insira as informaçoes do banco. Algumas já aparecerão como preenchidos, mas alguns devem ser inseridos de acordo   
+Insira as informaçoes do banco. Algumas já aparecerão como preenchidos, mas outras devem ser inseridas de acordo   
 com o arquivo **docker-compose**:  
 * __Banco de Dados__: *MYSQL_DATABASE* no campo _environment_.
-* __Senha__: *MYSQL_ROOT_PASSWORD* , também no campo _environment_.
-* __Porta__: Primeiro valor decladrado no campo _ports_
+* __Senha__: *MYSQL_ROOT_PASSWORD* , no campo _environment_.
+* __Porta__: Primeiro valor declarado no campo _ports_
 
 ![Passo 2](images/conexao_dbeaver_02.PNG "passo 2")
 
 ### Passo 3:
 Ainda no menu de conexão, vá na aba __Propiedades do driver__ e coloque como **true** o valor  
-da propriedade **alowPublicKeyRetrival**. Certificando isso, teste a  conexão e clique em  
+da propriedade **alowPublicKeyRetrival**. Após isso, teste a  conexão e clique em  
  __Concluir__.
 
 ![Passo 3](images/conexao_dbeaver_03.PNG "passo 3")
@@ -94,4 +94,4 @@ CREATE DATABASE `testes`;
 ### Link do tutorial que auxiliou no desenvolvimento do projeto.
 
 Link: [Tutorial no Medium](https://medium.com/@alan-vieira/rodando-mysql-no-docker-e6e05b727196)    
-Autor do tutorial: [Alan Vieira](https://medium.com/@alan-vieira)
+Autor: [Alan Vieira](https://medium.com/@alan-vieira)
