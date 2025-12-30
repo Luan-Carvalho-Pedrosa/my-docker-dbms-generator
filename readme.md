@@ -15,7 +15,8 @@ controlado, autônomo e portátil, chamado de **container**, separado do sistema
 possível de ser usado em qualquer outro.
 
 #### Docker  
-![docker_logo](images/docker_Logo.PNG) 
+
+![docker_logo](images/docker_Logo.PNG)  
 
 Atualmente, o Docker é a plataforma de containerização mais destacável.
 
